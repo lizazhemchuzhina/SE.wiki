@@ -9,5 +9,5 @@ Users want to know if a project is about to break down before it actually happen
 
 ## Versions
 
-- v1.0
-- v1.1 is under active development. (**recommended**)
+- [v1.0](https://github.com/lizazhemchuzhina/SE/wiki/Version-1.0)
+- [v1.1](https://github.com/lizazhemchuzhina/SE/wiki/Version-1.1) is under active development. (**recommended**)
